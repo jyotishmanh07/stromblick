@@ -2,7 +2,6 @@
   "source": "Bundesnetzagentur | SMARD.de",
   "source_url": "https://www.smard.de/app/chart_data/410/DE/index_hour.json",
   "chunk_urls": [
-    "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1701039600000.json",
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1701644400000.json",
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1702249200000.json",
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1702854000000.json",
@@ -158,15 +157,16 @@
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1793574000000.json",
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1794178800000.json",
     "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1794783600000.json",
-    "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1795388400000.json"
+    "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1795388400000.json",
+    "https://www.smard.de/app/chart_data/410/DE/410_DE_hour_1795993200000.json"
   ],
   "module_id": 410,
   "region": "DE",
   "resolution": "hour",
-  "collected_at": "2026-11-24T17:26:59.451097+00:00",
-  "rows": 26219,
-  "first_timestamp": "2023-11-26T23:00:00+00:00",
-  "last_timestamp": "2026-11-23T09:00:00+00:00",
+  "collected_at": "2026-11-30T17:04:23.519541+00:00",
+  "rows": 26225,
+  "first_timestamp": "2023-12-03T23:00:00+00:00",
+  "last_timestamp": "2026-11-30T15:00:00+00:00",
   "quality": {
     "passed": true,
     "checks": [
@@ -181,8 +181,8 @@
         "name": "non_empty",
         "passed": true,
         "severity": "error",
-        "detail": "26,219 rows",
-        "value": 26219
+        "detail": "26,225 rows",
+        "value": 26225
       },
       {
         "name": "timezone_aware_utc",
@@ -209,8 +209,8 @@
         "name": "has_observations",
         "passed": true,
         "severity": "error",
-        "detail": "26,219 observed hours",
-        "value": 26219
+        "detail": "26,225 observed hours",
+        "value": 26225
       },
       {
         "name": "plausible_range",

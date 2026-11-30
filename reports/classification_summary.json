@@ -6,32 +6,32 @@
     "labelled_days": 1055,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7431,
-        "pr_auc_lift": 2.339,
-        "roc_auc": 0.8843,
-        "brier": 0.1353,
-        "base_rate": 0.3176
+        "pr_auc": 0.7448,
+        "pr_auc_lift": 2.306,
+        "roc_auc": 0.8827,
+        "brier": 0.1392,
+        "base_rate": 0.323
       },
       "Calendar logistic": {
-        "pr_auc": 0.5516,
-        "pr_auc_lift": 1.736,
-        "roc_auc": 0.7919,
-        "brier": 0.1897,
-        "base_rate": 0.3176
+        "pr_auc": 0.5552,
+        "pr_auc_lift": 1.719,
+        "roc_auc": 0.7929,
+        "brier": 0.1898,
+        "base_rate": 0.323
       },
       "Majority class": {
-        "pr_auc": 0.3523,
-        "pr_auc_lift": 1.109,
-        "roc_auc": 0.5414,
-        "brier": 0.2195,
-        "base_rate": 0.3176
+        "pr_auc": 0.3685,
+        "pr_auc_lift": 1.141,
+        "roc_auc": 0.5426,
+        "brier": 0.2222,
+        "base_rate": 0.323
       }
     },
     "operating_point": {
       "threshold": 0.05,
-      "precision": 0.5514,
-      "recall": 0.9024,
-      "flagged": 486
+      "precision": 0.5553,
+      "recall": 0.8974,
+      "flagged": 488
     }
   },
   "anomaly": {
@@ -41,32 +41,32 @@
     "labelled_days": 1054,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7115,
-        "pr_auc_lift": 6.153,
-        "roc_auc": 0.9314,
-        "brier": 0.0546,
+        "pr_auc": 0.7147,
+        "pr_auc_lift": 6.181,
+        "roc_auc": 0.9388,
+        "brier": 0.0517,
         "base_rate": 0.1156
       },
       "Calendar logistic": {
-        "pr_auc": 0.6093,
-        "pr_auc_lift": 5.269,
+        "pr_auc": 0.6098,
+        "pr_auc_lift": 5.273,
         "roc_auc": 0.9388,
-        "brier": 0.0862,
+        "brier": 0.0866,
         "base_rate": 0.1156
       },
       "Majority class": {
-        "pr_auc": 0.0958,
-        "pr_auc_lift": 0.828,
-        "roc_auc": 0.4318,
+        "pr_auc": 0.0961,
+        "pr_auc_lift": 0.831,
+        "roc_auc": 0.4346,
         "brier": 0.1025,
         "base_rate": 0.1156
       }
     },
     "operating_point": {
       "threshold": 0.05,
-      "precision": 0.6667,
-      "recall": 0.8519,
-      "flagged": 138
+      "precision": 0.6857,
+      "recall": 0.8889,
+      "flagged": 140
     }
   }
 }
