@@ -8,13 +8,13 @@ Two baselines make the comparison honest: a majority-class predictor (the floor)
 
 ## High-demand day
 
-1,055 labelled days, 935 scored chronologically after a 120-day warm-up; every model refit at every origin. Positive rate over the scored window: 32.3% (302 days).
+1,055 labelled days, 935 scored chronologically after a 120-day warm-up; every model refit at every origin. Positive rate over the scored window: 32.8% (307 days).
 
 | Model | PR-AUC | Lift over base rate | ROC-AUC | Brier |
 |---|---|---|---|---|
-| HistGradientBoosting | 0.745 | 2.31× | 0.883 | 0.1392 |
-| Calendar logistic | 0.555 | 1.72× | 0.793 | 0.1898 |
-| Majority class | 0.368 | 1.14× | 0.543 | 0.2222 |
+| HistGradientBoosting | 0.751 | 2.29× | 0.882 | 0.1405 |
+| Calendar logistic | 0.556 | 1.69× | 0.790 | 0.1942 |
+| Majority class | 0.385 | 1.17× | 0.545 | 0.2261 |
 
 **HistGradientBoosting** ranks best. PR-AUC is read against the base rate, not against 0.5 — the lift column is the honest version. The majority-class row is the floor: it predicts the training positive rate for every day, so any ranking it appears to achieve is noise.
 
@@ -24,9 +24,9 @@ Two baselines make the comparison honest: a majority-class predictor (the floor)
 
 ### Choosing an operating point
 
-Assuming a missed day costs 10× a false alarm, expected cost is lowest at a threshold of **0.05** — flagging 488 days to catch 271 of 302, at 56% precision and 90% recall. That ratio is an assumption, not a measurement: change it and the operating point moves, which is the point of reporting the whole curve rather than one number.
+Assuming a missed day costs 10× a false alarm, expected cost is lowest at a threshold of **0.05** — flagging 488 days to catch 278 of 307, at 57% precision and 91% recall. That ratio is an assumption, not a measurement: change it and the operating point moves, which is the point of reporting the whole curve rather than one number.
 
-> **This is a boundary solution.** The minimum sits at the lowest threshold searched, which means a 10:1 cost ratio against a 32% base rate is extreme enough that flagging nearly everything wins — the model is barely consulted. Read it as a statement about the assumed costs, not as a tuned threshold. A ratio below roughly 2:1 is where the decision starts depending on the model's ranking at all.
+> **This is a boundary solution.** The minimum sits at the lowest threshold searched, which means a 10:1 cost ratio against a 33% base rate is extreme enough that flagging nearly everything wins — the model is barely consulted. Read it as a statement about the assumed costs, not as a tuned threshold. A ratio below roughly 2:1 is where the decision starts depending on the model's ranking at all.
 
 ## Anomaly day
 
@@ -34,9 +34,9 @@ Assuming a missed day costs 10× a false alarm, expected cost is lowest at a thr
 
 | Model | PR-AUC | Lift over base rate | ROC-AUC | Brier |
 |---|---|---|---|---|
-| HistGradientBoosting | 0.715 | 6.18× | 0.939 | 0.0517 |
-| Calendar logistic | 0.610 | 5.27× | 0.939 | 0.0866 |
-| Majority class | 0.096 | 0.83× | 0.435 | 0.1025 |
+| HistGradientBoosting | 0.709 | 6.13× | 0.929 | 0.0516 |
+| Calendar logistic | 0.610 | 5.28× | 0.939 | 0.0873 |
+| Majority class | 0.096 | 0.83× | 0.437 | 0.1025 |
 
 **HistGradientBoosting** ranks best. PR-AUC is read against the base rate, not against 0.5 — the lift column is the honest version. The majority-class row is the floor: it predicts the training positive rate for every day, so any ranking it appears to achieve is noise.
 
@@ -46,7 +46,7 @@ Assuming a missed day costs 10× a false alarm, expected cost is lowest at a thr
 
 ### Choosing an operating point
 
-Assuming a missed day costs 10× a false alarm, expected cost is lowest at a threshold of **0.05** — flagging 140 days to catch 96 of 108, at 69% precision and 89% recall. That ratio is an assumption, not a measurement: change it and the operating point moves, which is the point of reporting the whole curve rather than one number.
+Assuming a missed day costs 10× a false alarm, expected cost is lowest at a threshold of **0.05** — flagging 137 days to catch 94 of 108, at 69% precision and 87% recall. That ratio is an assumption, not a measurement: change it and the operating point moves, which is the point of reporting the whole curve rather than one number.
 
 > **This is a boundary solution.** The minimum sits at the lowest threshold searched, which means a 10:1 cost ratio against a 12% base rate is extreme enough that flagging nearly everything wins — the model is barely consulted. Read it as a statement about the assumed costs, not as a tuned threshold. A ratio below roughly 8:1 is where the decision starts depending on the model's ranking at all.
 

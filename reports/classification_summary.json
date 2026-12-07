@@ -6,31 +6,31 @@
     "labelled_days": 1055,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7448,
-        "pr_auc_lift": 2.306,
-        "roc_auc": 0.8827,
-        "brier": 0.1392,
-        "base_rate": 0.323
+        "pr_auc": 0.7515,
+        "pr_auc_lift": 2.289,
+        "roc_auc": 0.8816,
+        "brier": 0.1405,
+        "base_rate": 0.3283
       },
       "Calendar logistic": {
-        "pr_auc": 0.5552,
-        "pr_auc_lift": 1.719,
-        "roc_auc": 0.7929,
-        "brier": 0.1898,
-        "base_rate": 0.323
+        "pr_auc": 0.5564,
+        "pr_auc_lift": 1.695,
+        "roc_auc": 0.7902,
+        "brier": 0.1942,
+        "base_rate": 0.3283
       },
       "Majority class": {
-        "pr_auc": 0.3685,
-        "pr_auc_lift": 1.141,
-        "roc_auc": 0.5426,
-        "brier": 0.2222,
-        "base_rate": 0.323
+        "pr_auc": 0.3855,
+        "pr_auc_lift": 1.174,
+        "roc_auc": 0.5448,
+        "brier": 0.2261,
+        "base_rate": 0.3283
       }
     },
     "operating_point": {
       "threshold": 0.05,
-      "precision": 0.5553,
-      "recall": 0.8974,
+      "precision": 0.5697,
+      "recall": 0.9055,
       "flagged": 488
     }
   },
@@ -41,32 +41,32 @@
     "labelled_days": 1054,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7147,
-        "pr_auc_lift": 6.181,
-        "roc_auc": 0.9388,
-        "brier": 0.0517,
+        "pr_auc": 0.7092,
+        "pr_auc_lift": 6.134,
+        "roc_auc": 0.9288,
+        "brier": 0.0516,
         "base_rate": 0.1156
       },
       "Calendar logistic": {
-        "pr_auc": 0.6098,
-        "pr_auc_lift": 5.273,
+        "pr_auc": 0.6102,
+        "pr_auc_lift": 5.277,
         "roc_auc": 0.9388,
-        "brier": 0.0866,
+        "brier": 0.0873,
         "base_rate": 0.1156
       },
       "Majority class": {
-        "pr_auc": 0.0961,
-        "pr_auc_lift": 0.831,
-        "roc_auc": 0.4346,
+        "pr_auc": 0.0962,
+        "pr_auc_lift": 0.832,
+        "roc_auc": 0.4367,
         "brier": 0.1025,
         "base_rate": 0.1156
       }
     },
     "operating_point": {
       "threshold": 0.05,
-      "precision": 0.6857,
-      "recall": 0.8889,
-      "flagged": 140
+      "precision": 0.6861,
+      "recall": 0.8704,
+      "flagged": 137
     }
   }
 }
