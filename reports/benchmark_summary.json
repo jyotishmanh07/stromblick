@@ -1,81 +1,81 @@
 {
-  "snapshot_start": "2023-12-17 23:00:00+00:00",
-  "snapshot_end": "2026-12-14 21:00:00+00:00",
-  "rows": 26231,
+  "snapshot_start": "2023-12-24 23:00:00+00:00",
+  "snapshot_end": "2026-12-21 11:00:00+00:00",
+  "rows": 26221,
   "origins": 366,
   "step_hours": 24,
   "horizon_hours": 24,
-  "eval_start": "2025-12-13 22:00:00+00:00",
-  "eval_end": "2026-12-14 21:00:00+00:00",
+  "eval_start": "2025-12-20 12:00:00+00:00",
+  "eval_end": "2026-12-21 11:00:00+00:00",
   "eval_hours": 8784,
   "champion": "HistGradientBoosting",
   "model_version": "v2",
   "params_hash": "e38777e9",
-  "lift_vs_seasonal_naive_pct": 58.5,
+  "lift_vs_seasonal_naive_pct": 58.3,
   "models": {
     "Seasonal naive": {
-      "mae_mean": 3891.7,
-      "mae_std": 3260.1,
-      "rmse_mean": 4436.7,
-      "smape_mean": 7.423
+      "mae_mean": 3887.4,
+      "mae_std": 2241.7,
+      "rmse_mean": 4899.3,
+      "smape_mean": 7.416
     },
     "SARIMAX": {
-      "mae_mean": 3362.1,
-      "mae_std": 2774.3,
-      "rmse_mean": 3984.4,
-      "smape_mean": 6.338
+      "mae_mean": 3963.7,
+      "mae_std": 2521.3,
+      "rmse_mean": 4886.3,
+      "smape_mean": 7.682
     },
     "HistGradientBoosting": {
-      "mae_mean": 1615.0,
-      "mae_std": 961.5,
-      "rmse_mean": 1983.5,
-      "smape_mean": 2.965
+      "mae_mean": 1620.1,
+      "mae_std": 891.2,
+      "rmse_mean": 1991.0,
+      "smape_mean": 3.049
     }
   },
   "interval_coverage": {
     "nominal": 95.0,
-    "empirical": 94.71,
+    "empirical": 94.76,
     "hours_scored": 8112.0,
-    "mean_band_mw": 9284.68
+    "mean_band_mw": 8578.8
   },
   "significance": {
     "comparisons": {
       "Seasonal naive": {
-        "mean_diff": -2276.7166,
-        "ci_lower": -2609.4585,
-        "ci_upper": -1953.9143,
-        "wilcoxon_p": 3.34e-33,
+        "mean_diff": -2267.2138,
+        "ci_lower": -2510.8482,
+        "ci_upper": -2030.0424,
+        "wilcoxon_p": 5.64e-39,
         "n": 366.0,
-        "dm_dm_stat": -13.9533,
-        "dm_p_value": 8.8e-44,
+        "dm_dm_stat": -13.7147,
+        "dm_p_value": 2.26e-42,
         "dm_n": 8784.0
       },
       "SARIMAX": {
-        "mean_diff": -1747.0531,
-        "ci_lower": -2038.7478,
-        "ci_upper": -1462.7792,
-        "wilcoxon_p": 2.54e-28,
+        "mean_diff": -2343.5326,
+        "ci_lower": -2605.1706,
+        "ci_upper": -2083.8082,
+        "wilcoxon_p": 4.89e-42,
         "n": 366.0,
-        "dm_dm_stat": -12.4872,
-        "dm_p_value": 1.75e-35,
+        "dm_dm_stat": -15.0764,
+        "dm_p_value": 9.96e-51,
         "dm_n": 8784.0
       }
     },
     "holiday_slice": {
-      "mean_diff": 1403.4076,
-      "ci_lower": 1045.0991,
-      "ci_upper": 1793.1131,
+      "mean_diff": 917.6514,
+      "ci_lower": 551.5827,
+      "ci_upper": 1322.683,
       "permutation_p": 0.0002,
-      "cohens_d": 0.8593,
+      "cohens_d": 0.5665,
       "n_slice": 216.0,
       "n_rest": 8568.0
     },
     "coverage": {
-      "mean_coverage": 0.9471,
-      "ci_lower": 0.9347,
-      "ci_upper": 0.9588,
+      "mean_coverage": 0.9476,
+      "ci_lower": 0.9366,
+      "ci_upper": 0.9577,
       "nominal": 0.95,
-      "p_value": 0.636,
+      "p_value": 0.66,
       "n_origins": 338.0
     },
     "champion_beats_all_rivals": true
@@ -83,15 +83,15 @@
   "top_features": [
     [
       "lag_1h",
-      9535.452970408673
+      8960.728075293508
     ],
     [
       "hour",
-      1649.0218917301288
+      1923.7134448251006
     ],
     [
       "weekday",
-      134.25357147793886
+      102.89484188912306
     ]
   ],
   "worst_hour": 12

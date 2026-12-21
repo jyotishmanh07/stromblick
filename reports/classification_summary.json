@@ -2,71 +2,71 @@
   "high_demand": {
     "label": "High-demand day",
     "champion": "HistGradientBoosting",
-    "scored_days": 936,
-    "labelled_days": 1056,
+    "scored_days": 935,
+    "labelled_days": 1055,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7494,
-        "pr_auc_lift": 2.234,
+        "pr_auc": 0.7614,
+        "pr_auc_lift": 2.274,
         "roc_auc": 0.88,
-        "brier": 0.1444,
-        "base_rate": 0.3355
+        "brier": 0.1432,
+        "base_rate": 0.3348
       },
       "Calendar logistic": {
-        "pr_auc": 0.5376,
-        "pr_auc_lift": 1.603,
-        "roc_auc": 0.777,
-        "brier": 0.2034,
-        "base_rate": 0.3355
+        "pr_auc": 0.5354,
+        "pr_auc_lift": 1.6,
+        "roc_auc": 0.7759,
+        "brier": 0.2025,
+        "base_rate": 0.3348
       },
       "Majority class": {
-        "pr_auc": 0.4018,
-        "pr_auc_lift": 1.198,
-        "roc_auc": 0.5532,
-        "brier": 0.2307,
-        "base_rate": 0.3355
+        "pr_auc": 0.383,
+        "pr_auc_lift": 1.144,
+        "roc_auc": 0.5451,
+        "brier": 0.2299,
+        "base_rate": 0.3348
       }
     },
     "operating_point": {
       "threshold": 0.05,
-      "precision": 0.5776,
-      "recall": 0.9013,
-      "flagged": 490
+      "precision": 0.5802,
+      "recall": 0.901,
+      "flagged": 486
     }
   },
   "anomaly": {
     "label": "Anomaly day",
     "champion": "HistGradientBoosting",
-    "scored_days": 935,
-    "labelled_days": 1055,
+    "scored_days": 934,
+    "labelled_days": 1054,
     "models": {
       "HistGradientBoosting": {
-        "pr_auc": 0.7435,
-        "pr_auc_lift": 6.378,
-        "roc_auc": 0.938,
-        "brier": 0.0512,
-        "base_rate": 0.1166
+        "pr_auc": 0.7394,
+        "pr_auc_lift": 6.336,
+        "roc_auc": 0.9406,
+        "brier": 0.0489,
+        "base_rate": 0.1167
       },
       "Calendar logistic": {
-        "pr_auc": 0.6301,
-        "pr_auc_lift": 5.405,
-        "roc_auc": 0.9434,
-        "brier": 0.0857,
-        "base_rate": 0.1166
+        "pr_auc": 0.6369,
+        "pr_auc_lift": 5.457,
+        "roc_auc": 0.9443,
+        "brier": 0.0861,
+        "base_rate": 0.1167
       },
       "Majority class": {
-        "pr_auc": 0.0978,
-        "pr_auc_lift": 0.839,
-        "roc_auc": 0.4421,
-        "brier": 0.1033,
-        "base_rate": 0.1166
+        "pr_auc": 0.097,
+        "pr_auc_lift": 0.831,
+        "roc_auc": 0.4371,
+        "brier": 0.1034,
+        "base_rate": 0.1167
       }
     },
     "operating_point": {
-      "threshold": 0.05,
-      "precision": 0.6835,
-      "recall": 0.8716,
-      "flagged": 139
+      "threshold": 0.1,
+      "precision": 0.7266,
+      "recall": 0.8532,
+      "flagged": 128
     }
   }
 }
